@@ -5,4 +5,3 @@ matplotlib
 numpy
 scikit-learn
 
-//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
